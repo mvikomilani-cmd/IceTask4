@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#03A9F4"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/welcomeTextView"
+        android:layout_width="190dp"
+        android:layout_height="55dp"
+        android:text="Hello World!"
+        android:textColor="#F0E4E4"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.508" />
+
+    <EditText
+        android:id="@+id/nameEditText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Name "
+        android:textColor="#F0E8E8"
+        android:textSize="34sp"
+        tools:layout_editor_absoluteX="338dp"
+        tools:layout_editor_absoluteY="395dp" />
+
+    <Switch
+        android:id="@+id/XhosaSwitch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#CFDBE6"
+        android:text="Xhosa"
+        tools:layout_editor_absoluteX="709dp"
+        tools:layout_editor_absoluteY="1202dp" />
+
+    <Button
+        android:id="@+id/clickMeButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Click Me"
+        android:textColorLink="#E0D5D5"
+        tools:layout_editor_absoluteX="703dp"
+        tools:layout_editor_absoluteY="990dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
